@@ -49,7 +49,7 @@ MIS graduate (Nişantaşı University, full scholarship) · 42 Istanbul alumnus 
 - **Matechron**, co-founder of a wearable tech startup for pets (Bilişim Vadisi ecosystem) · 2023 – 2024
 - **TEKNOFEST**, competition lead · **Nişantaşı University Cyber Security Club**, vice president
 - **42 projects:** [Libft](https://github.com/mahmutceelik/Libft) · [ft_printf](https://github.com/mahmutceelik/Ft_Printf) · [get_next_line](https://github.com/mahmutceelik/get_next_line)
-- 🗺️ **Now learning:** GIS for FTTH planning with QGIS, Google Earth and Python (geopandas)
+- 🗺️ **[CBS-Ogrenme](https://github.com/mahmutceelik/CBS-Ogrenme)**: my GIS learning notes for FTTH planning, with QGIS exercises and Python (geopandas) notebooks
 
 ---
 
