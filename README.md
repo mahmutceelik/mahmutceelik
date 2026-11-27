@@ -1,6 +1,6 @@
 # Hi, I'm Mahmut 👋
 
-**Fiber Rollout Specialist (FTTH) at DEEP Bilişim** · Istanbul 🇹🇷
+**Fiber Rollout Specialist · FTTH Project Planning & Coordination** · Istanbul 🇹🇷
 
 I work on FTTH fiber infrastructure projects: planning, field coordination and tracking construction progress through rollout. My background is in sales, business development and operations, and I like analyzing processes, solving problems and making work run more efficiently.
 
@@ -12,9 +12,10 @@ MIS graduate (Nişantaşı University, full scholarship) · 42 Istanbul alumnus 
 
 ## 💼 Experience
 
-**Fiber Rollout Specialist** · DEEP Bilişim · *07/2026 – present*
-- Planning, field operations and rollout coordination for FTTH fiber infrastructure projects
-- Following construction progress in the field and coordinating between planning and field teams
+**Fiber Rollout Specialist** · FTTH infrastructure · *07/2026 – present*
+- Planning and coordinating FTTH fiber rollout projects from design to field completion
+- Managing field operations and construction progress tracking, coordinating between planning and field teams
+- Tracking project status and rollout data in Excel; adding GIS (QGIS) to my workflow
 
 **Owner** · Çelik İnşaat ve Yapı Malzemeleri (family business, 30+ years) · *06/2024 – 09/2026*
 - Ran sales, customer relations, supplier management and business development
@@ -75,7 +76,7 @@ MIS graduate (Nişantaşı University, full scholarship) · 42 Istanbul alumnus 
 <details>
 <summary>🇹🇷 Türkçe özet</summary>
 
-DEEP Bilişim'de **Fiber Rollout Specialist** olarak FTTH fiber altyapı projelerinde çalışıyorum. Planlama, saha koordinasyonu ve imalat takibini yürütüyorum. Öncesinde satış, iş geliştirme ve operasyon alanlarında deneyim kazandım: aile işletmemizde e-ticaret kanalını kurdum, 3pmetrics'te B2B SaaS satışı yaptım, InvenDO'da girişimlerle çalıştım. Yönetim Bilişim Sistemleri mezunuyum ve 42 İstanbul'un ilk öğrencileri arasındayım. Şu anda fiber planlama için CBS (QGIS, Python) öğreniyorum.
+**Fiber Rollout Specialist** olarak FTTH fiber altyapı projelerinde çalışıyorum. Proje planlaması, saha koordinasyonu ve imalat takibini yürütüyorum. Öncesinde satış, iş geliştirme ve operasyon alanlarında deneyim kazandım: aile işletmemizde e-ticaret kanalını kurdum, 3pmetrics'te B2B SaaS satışı yaptım, InvenDO'da girişimlerle çalıştım. Yönetim Bilişim Sistemleri mezunuyum ve 42 İstanbul'un ilk öğrencileri arasındayım. Şu anda fiber planlama için CBS (QGIS, Python) öğreniyorum.
 
 İletişim için [LinkedIn](https://www.linkedin.com/in/mahmutceelik/).
 </details>
